@@ -1,253 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <!-- Metadata of the Webpage -->
-    <!-- Character-set Metadata -->
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <!-- Viewport Metadata -->
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- Description Metadata-->
-    <meta name="description" content="Portfolio Website" />
-    <!-- Author Metadata -->
-    <meta name="author" content="Sauman Das" />
-    <!-- Keyword Metadata -->
-    <meta
-      name="keywords"
-      content="Sauman Das, Sauman, SD0313"
-    />
-    <!-- Webpage Logo -->
-    <link rel="shortcut icon" href="./assets/img/sdas2.png" />
-    <!-- Webpage Title -->
-    <title>Sauman Das</title>
-
-    <!-- Import CSS: Main Stylesheet -->
-    <link rel="stylesheet" href="./assets/css/main.css" />
-  </head>
-
-  <body>
-    
-    <div id="particles-js">
-      <div class="header">
-        <h1>
-          <picture>
-            <source
-              type="image/webp"
-              srcset="./assets/img/webp/sdas2.webp"
-              alt="Professional Me"
-              width="20%"
-              style="border-radius: 100%"
-            />
-            <img
-              src="./assets/img/sdas2.png"
-              alt="Professional Me"
-              width="20%"
-              style="border-radius: 50%"
-            />
-          </picture>
-          <span class="site-title">SAUMAN DAS</span>
-          <span class="site-description">TJHSST Class of 2023</span>
-        </h1>
-        <div class="header-icons">
-          
-          <a aria-label="My Github Profile" target="_blank" href="https://github.com/SD0313">
-            <i class="icon fa fa-github-alt" aria-hidden="true"></i>
-          </a>
-          <a aria-label="My Google Scholar Profile" target="_blank" href="https://scholar.google.com/citations?user=LEs2Di0AAAAJ&hl=en">
-            <i class="icon fa fa-graduation-cap" aria-hidden="true"></i>
-          </a>
-          <a aria-label="My Résumé" target="_blank" href="./assets/Das_Sauman_Resume - Current.pdf">
-            <i class="icon fa fa fa-file-pdf-o" aria-hidden="true"></i>
-          </a>
-          <a aria-label="Send Email" href="mailto:saumand9424@gmail.com" target="_blank"
-            ><i class="icon fa fa-envelope"></i
-          ></a>
-        </div>
-        <div class="header-links">
-          <a class="link" href="#about" data-scroll>About Me</a>
-          <a class="link" href="#Activities" data-scroll>Activities</a>
-          <a class="link" href="#awards" data-scroll>Awards</a>
-          <a class="link" href="#projects" data-scroll>Research</a>
-        </div>
-      </div>
-      <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
-    </div>
-
-    <!-- About Section -->
-    <section id="about">
-      <!-- User Introduction-->
-      <div class="user-details">
-        <h1>About Me</h1>
-        <p>
-          I am a <b>rising senior at Thomas Jefferson High School for Science and Technology</b>. I am currently taking several advanced courses
-          in Computer Science and Math. I love to do research related to AI/Machine Learning and look forward to presenting 
-          my work in more places. Outside of school, I enjoy playing tennis as a part of my school's Varsity Tennis Team.
-        </p>
-      </div>
-    </section>
-    <!-- <section id="Activities"> -->
-      <!-- User Specifics -->
-      <!-- <div class="user"> -->
-        <!-- Technology Stack #1: Languages -->
-        <!-- <div class="tech">
-          <h2>TJ Machine Learning</h2>
-          <i class="devicon-python-plain colored"></i>
-          <i class="devicon-java-plain-wordmark colored"></i>
-          <i class="devicon-cplusplus-plain colored"></i>
-          <i class="devicon-javascript-plain colored"></i>
-          <p>My favorite languages for systems programming, software engineering, and data analysis.</p>
-        </div> -->
-
-        <!-- Technology Stack #2: Front-End -->
-        <!-- <div class="tech">
-          <h2>Front-End</h2>
-          <i class="devicon-react-original colored"></i>
-          <i class="devicon-bootstrap-plain-wordmark colored"></i>
-          <i class="devicon-html5-plain-wordmark colored"></i>
-          <i class="devicon-css3-plain-wordmark colored"></i>
-          <p>My preferred technologies for front-end web development and component design.</p>
-        </div> -->
-
-        <!-- Technology Stack #3: Back-End -->
-        <!-- <div class="tech">
-          <h2>Back-End</h2>
-          <i class="devicon-nodejs-plain colored"></i>
-          <i class="devicon-express-original-wordmark colored"></i>
-          <i class="devicon-mongodb-plain-wordmark colored"></i>
-          <i class="devicon-postgresql-plain-wordmark colored"></i>
-          <p>My preferred technologies for back-end web programming and database architecture.</p>
-        </div> -->
-
-        <!-- Technology Stack #4: Tools -->
-        <!-- <div class="tech">
-          <h2>Tools</h2>
-          <i class="devicon-git-plain-wordmark colored"></i>
-          <i class="devicon-visualstudio-plain colored"></i>
-          <i class="devicon-github-plain-wordmark colored"></i>
-          <i class="devicon-docker-plain-wordmark colored"></i>
-          <p>My favorite tools for version control, code editing, and container orchestration.</p>
-        </div> -->
-      <!-- </div> -->
-
-    <!-- </section> -->
-
-    <!-- Projects Section -->
-    <section id="projects">
-      <div class="user-details">
-        <h1>Projects/Research</h1>
-      </div>
-
-      <!-- User Project #1: Personal Résumé Website -->
-      <div class="user-projects">
-        <div class="images-right">
-          <picture>
-            <!-- <source type="image/webp" srcset="./assets/img/webp/Personal-Resume-Website.webp" alt="Personal Website" /> -->
-            <img alt="Personal Website" src="./assets/img/jpg/LatentNet.png" />
-          </picture>
-        </div>
-        
-        <div class="contents" style="text-align: center">
-          <h3>Automated Bias Reduction in Deep Learning Based Melanoma Diagnosis using a Semi-Supervised Algorithm</h3>
-          <a class="project-link" target="_blank" href="https://ieeexplore.ieee.org/abstract/document/9669772">IEEE BIBM</a>
-          <a class="project-link" target="_blank" href="https://abstracts.societyforscience.org/Home/FullAbstract?Category=Any%20Category&AllAbstracts=True&FairCountry=Any%20Country&FairState=Any%20State&ProjectId=21558">Regeneron ISEF Abstract</a>
-          <!-- <a class="project-link" target="_blank" href="https://www.medrxiv.org/content/10.1101/2021.01.13.21249774v2">medRxiv</a> -->
-          <a class="project-link" target="_blank" href="https://github.com/SD0313/ISEF-2021">GitHub</a>
-          <!-- <p style="text-align: justify">
-            I developed and designed a website using ReactJS and Bootstrap, hosted on Github Pages, to showcase my web
-            presence, story, work experience, education, projects, and achievements in an interactive and
-            visually-appealing format.
-          </p> -->
-          
-        </div>
-      </div>
-
-      <!-- User Project #2: Summer 2020 Project -->
-      <div class="user-projects">
-        <div class="images-left">
-          <picture>
-            <!-- <source type= "image/webp" srcset="./assets/img/webp/Perpetual-Crusades.webp" alt="Perpetual Crusades" /> -->
-            <img alt="MGMT" src="./assets/img/jpg/Vertical_Summary_v2.jpg" />
-          </picture>
-        </div>
-        <div class="contents-right" style="text-align: center">
-          <h3>Optimizing Prediction of MGMT Promoter Methylation from MRI Scans using Adversarial Learning</h3>
-          <a class="project-link" target="_blank" href="https://arxiv.org/abs/2201.04416">arXiv:2201.04416</a>
-          <a class="project-link" target="_blank" href="https://github.com/SD0313/MGMT-Methylation-Detection">GitHub</a>
-          <!-- <p style="text-align: justify"> 
-            I developed and designed a website using ReactJS and Bootstrap, hosted on Github Pages, to showcase my web
-            presence, story, work experience, education, projects, and achievements in an interactive and
-            visually-appealing format.
-          </p> -->
-          
-        </div>
-      </div>
-
-      <!-- User Project #3: COVID-19 Tracker App -->
-      <div class="user-projects">
-        <div class="images-right">
-          <picture>
-            <!-- <source type="image/webp" srcset="./assets/img/webp/Personal-Resume-Website.webp" alt="Personal Website" /> -->
-            <img alt="Personal Website" src="./assets/img/jpg/ichos.jpg" />
-          </picture>
-        </div>
-        
-        <div class="contents" style="text-align: center">
-          <h3>Ichos: A Web Application for Early Disease Screening Using Speech and Breath Recordings</h3>
-          <a class="project-link" target="_blank"  href="https://www.congressionalappchallenge.us/21-VA10/">Congressional App Challenge</a>
-          <!-- <a class="project-link" target="_blank" href="https://abstracts.societyforscience.org/Home/FullAbstract?Category=Any%20Category&AllAbstracts=True&FairCountry=Any%20Country&FairState=Any%20State&ProjectId=21558">Regeneron ISEF Abstract</a> -->
-          <!-- <a class="project-link" target="_blank" href="https://www.medrxiv.org/content/10.1101/2021.01.13.21249774v2">medRxiv</a> -->
-          <a class="project-link" target="_blank" href="./assets/Ichos_Paper.pdf">Paper</a>
-          <a class="project-link" target="_blank" href="https://www.fairfaxtimes.com/articles/fairfax_county/tjhsst-students-receive-congressional-app-award/article_67633a86-8aab-11ec-a555-5f34a522bbd3.html">Fairfax Times</a>
-          <!-- <p style="text-align: justify">
-            I developed and designed a website using ReactJS and Bootstrap, hosted on Github Pages, to showcase my web
-            presence, story, work experience, education, projects, and achievements in an interactive and
-            visually-appealing format.
-          </p> -->
-          
-        </div>
-      </div>
-
-      <!-- Use Project #4: Valuto: Account Management System -->
-      <div class="user-projects">
-        <div class="images-left">
-          <picture>
-            <!-- <source type= "images/webp" srcset="./assets/img/webp/Perpetual-Crusades.webp" alt="Perpetual Crusades" /> -->
-            <img alt="MGMT" src="./assets/img/jpg/pet.png" />
-          </picture>
-        </div>
-        <div class="contents-right" style="text-align: center">
-          <h3>Physical Education Tool (PET)</h3>
-          <a class="project-link" target="_blank" href="https://devpost.com/software/prosport">HooHacks</a>
-          <a class="project-link" target="_blank" href="https://github.com/arnavj22/hoohacks2022">GitHub</a>
-          <p style="text-align: justify"> 
-            PET is a software that can be used to help physical education teachers ensure 
-            their students are performing various exercises correctly through a virtual environment. 
-            The user uploads a video of them doing a squat, curl up, bicep curl, plank, and/or push 
-            up to the website, and PET provides real-time feedback of what, if anything, the user 
-            needs to improve about their form.
-          </p>
-          
-        </div>
-      </div>
-    </section>
-
-
-    <section id="awards">
-      
-    </section>
-
-
-    <footer class="footer">
-      <p>&copy; Sauman Das, 2022</p>
-    </footer>
-
-    <!-- Import JS: Particles Theme -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <!-- Import JS: Sweet Scroll -->
-    <script src="./assets/js/sweet-scroll.min.js"></script>
-    <!-- Import JS: Google Analytics -->
-    <script src="./assets/js/google-analytics.js"></script>
-    <!-- Import JS: Main Script -->
-    <script src="./assets/js/main.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sauman Das — Computer Science and Finance at the University of Pennsylvania. Engineering, machine learning research, and entrepreneurship.">
+<meta name="theme-color" content="#fbfaf8">
+<meta property="og:title" content="Sauman Das | Portfolio">
+<meta property="og:description" content="Engineering, research, and entrepreneurship. Penn M&T, Class of 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sd0313.github.io/">
+<meta property="og:image" content="https://sd0313.github.io/portfolio-assets/portrait.jpg">
+<title>Sauman Das</title>
+<link rel="icon" href="portfolio-assets/penn.png" type="image/png">
+<style>
+:root{--paper:#fbfaf8;--white:#fff;--ink:#182720;--body:#48544e;--muted:#68756d;--accent:#24624b;--line:#dedfd9;--soft:#eff3ee;--wrap:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;font-size:16px}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid #83ae9a;outline-offset:4px}img{display:block;max-width:100%}.wrap{max-width:var(--wrap);margin:auto;padding:0 36px}.header{position:sticky;top:0;z-index:5;background:rgba(251,250,248,.97);border-bottom:1px solid var(--line)}.header-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.wordmark{font-size:18px;letter-spacing:-.045em;font-weight:800;color:var(--ink)}.nav{display:flex;align-items:center;gap:25px}.nav a{color:var(--body);font-size:14px;font-weight:550}.nav a:hover{color:var(--accent)}.nav .nav-resume{color:var(--accent);border:1px solid #a6bdb0;border-radius:6px;padding:7px 13px}.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:7px;padding:8px 12px;color:var(--ink);font:inherit}.hero{display:grid;grid-template-columns:1.5fr .82fr;gap:78px;align-items:center;padding-top:88px;padding-bottom:83px}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent);margin-bottom:14px}.hero h1{font-size:clamp(60px,8vw,105px);font-weight:750;line-height:.99;letter-spacing:-.09em;margin:0 0 25px}.hero-intro{font-size:22px;line-height:1.5;letter-spacing:-.025em;margin:0 0 20px;color:var(--ink);max-width:620px}.hero-text{font-size:16px;line-height:1.8;color:var(--body);margin:0;max-width:620px}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}.button{display:inline-flex;justify-content:center;align-items:center;padding:11px 18px;border:1px solid var(--line);border-radius:6px;color:var(--ink);font-size:14px;font-weight:650;background:var(--white)}.button.primary{background:var(--accent);border-color:var(--accent);color:white}.button:hover{text-decoration:none;filter:brightness(.94)}.portrait{margin:0;position:relative}.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 36%;border-radius:10px}.portrait figcaption{font-size:12px;color:var(--muted);margin-top:9px;text-align:right}.landmark{border-top:1px solid var(--line);padding-top:61px;padding-bottom:61px;display:grid;grid-template-columns:220px 1fr;gap:34px}.section-head h2{font-size:31px;letter-spacing:-.055em;line-height:1.2;margin:0 0 8px}.section-head p{font-size:14px;color:var(--muted);margin:0;line-height:1.6}.entry{display:grid;grid-template-columns:54px 1fr;gap:20px;padding:0 0 27px;margin:0 0 27px;border-bottom:1px solid var(--line)}.entry:last-child{padding-bottom:0;margin-bottom:0;border:0}.logo{width:54px;height:54px;display:flex;align-items:center;justify-content:center;background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden;padding:7px}.logo img{width:100%;height:100%;object-fit:contain}.logo .initials{font-weight:750;font-size:16px;color:var(--accent);letter-spacing:-.06em}.entry-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.entry h3{font-size:20px;letter-spacing:-.025em;line-height:1.3;margin:0}.entry h3 a{color:var(--ink)}.date{font-size:13px;color:var(--muted);white-space:nowrap}.role{font-size:15px;font-weight:600;margin:5px 0 10px;color:var(--accent)}.entry p,.entry ul{font-size:15px;color:var(--body);margin:0;line-height:1.72}.entry ul{padding-left:19px}.entry li+li{margin-top:4px}.entry .detail{margin-top:8px}.papers{display:grid;gap:15px}.paper{background:white;border:1px solid var(--line);border-radius:9px;padding:21px;display:grid;gap:11px;grid-template-columns:1fr}.paper.with-image{grid-template-columns:160px 1fr;gap:21px}.paper .research-image{width:160px;height:117px;object-fit:contain;background:#f7f8f6;border-radius:5px;border:1px solid var(--line)}.paper .venue{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}.paper h3{font-size:18px;line-height:1.4;letter-spacing:-.025em;margin:0 0 7px}.paper .authors{font-size:13px;color:var(--muted);margin:0 0 8px}.paper p{font-size:14px;color:var(--body);margin:0 0 12px;line-height:1.65}.paper-links{display:flex;gap:15px;flex-wrap:wrap;font-weight:650;font-size:13px}.tags{display:flex;flex-wrap:wrap;gap:9px}.tag{padding:6px 12px;background:var(--soft);color:#344b3d;border-radius:4px;font-size:14px;font-weight:550}.achievements{display:grid;grid-template-columns:1fr 1fr;gap:14px}.achievement{border:1px solid var(--line);background:#fff;border-radius:7px;padding:18px}.achievement h3{font-size:16px;line-height:1.4;margin:0 0 5px}.achievement p{font-size:13px;color:var(--muted);margin:0}.contact{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--soft);border:1px solid #d7e1d6;border-radius:10px;margin-bottom:58px;padding:35px 37px}.contact h2{font-size:30px;letter-spacing:-.05em;margin:0}.contact p{color:var(--body);margin:6px 0 0}.footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted);padding:22px 0}.footer .wrap{display:flex;justify-content:space-between;gap:14px}.skills-head{margin-top:27px;font-size:14px;font-weight:650}.skip{position:absolute;left:-9999px}.skip:focus{left:15px;top:8px;background:white;padding:12px;z-index:10}
+@media(max-width:900px){.wrap{padding:0 26px}.hero{gap:33px;padding-top:58px;padding-bottom:58px}.landmark{grid-template-columns:160px 1fr;gap:24px}.nav{gap:13px}.nav a{font-size:13px}.hero-intro{font-size:20px}.paper.with-image{grid-template-columns:120px 1fr}.paper .research-image{width:120px;height:104px}}
+@media(max-width:670px){html{scroll-padding-top:78px}.wrap{padding:0 20px}.header-inner{min-height:64px;flex-wrap:wrap;gap:0}.menu-toggle{display:block}.nav{display:none;width:100%;padding:3px 0 16px;align-items:stretch;flex-direction:column;gap:0}.nav.open{display:flex}.nav a{padding:9px 0;font-size:15px}.nav .nav-resume{padding:7px 10px;margin-top:4px;align-self:flex-start}.hero{grid-template-columns:1fr;padding-top:39px;padding-bottom:41px;gap:28px}.hero h1{font-size:64px;letter-spacing:-.075em}.hero-intro{font-size:20px}.portrait{max-width:330px;width:100%;justify-self:center}.portrait img{aspect-ratio:5/4;object-position:center 28%}.landmark{grid-template-columns:1fr;padding-top:37px;padding-bottom:37px;gap:23px}.section-head h2{font-size:28px}.entry{grid-template-columns:42px 1fr;gap:13px}.logo{width:42px;height:42px;padding:5px}.entry-top{display:block}.date{display:block;margin-top:4px}.paper.with-image{grid-template-columns:1fr}.paper .research-image{width:100%;height:142px}.paper{padding:16px}.achievements{grid-template-columns:1fr}.contact{display:block;padding:24px;margin-bottom:33px}.footer .wrap{flex-wrap:wrap}.actions{margin-top:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner"><a class="wordmark" href="#">sauman das.</a><button class="menu-toggle" aria-controls="nav" aria-expanded="false">Menu</button><nav id="nav" class="nav" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#activities">Activities</a><a href="#contact">Contact</a><a class="nav-resume" href="portfolio-assets/Sauman_Das_Resume.pdf" target="_blank" rel="noopener">Résumé</a></nav></div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div><div class="eyebrow">University of Pennsylvania · Class of 2027</div><h1 id="hero-title">Hi, I'm<br>Sauman Das.</h1><p class="hero-intro">I study computer science and finance at Penn through the Jerome Fisher Program in Management &amp; Technology.</p><p class="hero-text">I'm interested in building technology that solves real-world problems, from machine learning and software systems to entrepreneurship and quantitative research. I've worked with teams ranging from early-stage startups to Palantir, and I sing with Penn Masala.</p>
+<div class="actions"><a class="button primary" href="portfolio-assets/Sauman_Das_Resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="button" href="https://github.com/SD0313" target="_blank" rel="noopener">GitHub</a><a class="button" href="https://www.linkedin.com/in/sauman-das/" target="_blank" rel="noopener">LinkedIn</a><a class="button" href="mailto:sauman@wharton.upenn.edu">Email</a></div></div>
+<figure class="portrait"><img src="portfolio-assets/portrait.jpg" alt="Portrait of Sauman Das" width="750" height="1126"><figcaption>Photo: Penn Masala</figcaption></figure>
+</section>
+<section id="experience" class="landmark"><div class="section-head"><h2>Experience</h2><p>Building and deploying technology with real users.</p></div><div>
+<article class="entry"><div class="logo"><img src="portfolio-assets/palantir.png" alt="Palantir logo"></div><div><div class="entry-top"><h3><a href="https://www.palantir.com/">Palantir</a></h3><span class="date">Jun – Aug 2026 · New York</span></div><div class="role">Forward Deployed Engineer (Delta)</div><ul><li>Built software with the CDC to track the spread of a measles outbreak and help epidemiologists identify case submission errors through data provenance.</li><li>Led discussions on-site with the CDC's measles program lead and designed an AI agent with custom MCP tooling to support platform workflows.</li></ul></div></article>
+<article class="entry"><div class="logo"><img src="portfolio-assets/telora.png" alt="Telora logo"></div><div><div class="entry-top"><h3><a href="https://telora.com/">Telora</a></h3><span class="date">May – Aug 2025 · Miami</span></div><div class="role">Founder &amp; Startup Accelerator Fellow</div><ul><li>Selected as one of nine teams from 800+ applicants to receive $40,000 in funding to pursue a startup idea.</li><li>Built automation for hotel front-desk workflows, including an integration with Choice Advantage PMS at a Quality Inn.</li></ul></div></article>
+<article class="entry"><div class="logo"><img src="portfolio-assets/terrafuse.png" alt="Terrafuse AI logo"></div><div><div class="entry-top"><h3><a href="https://terrafuse.ai/">Terrafuse AI</a></h3><span class="date">Dec 2024 – Jun 2025</span></div><div class="role">AI Engineering Intern</div><ul><li>Worked with the founder on wildfire risk prediction for insurance applications, validating model performance against the 2025 Los Angeles wildfires.</li><li>Developed visualizations, performance metrics, and an LLM-based approach to improve model interpretability.</li></ul></div></article>
+<article class="entry"><div class="logo"><img src="portfolio-assets/roam.png" alt="Roam logo"></div><div><div class="entry-top"><h3><a href="https://ro.am/">Roam</a></h3><span class="date">Jun – Aug 2024</span></div><div class="role">Software Engineering Intern</div><ul><li>Worked alongside founding engineers on frontend and backend systems for a virtual workplace product.</li><li>Built CPU and memory monitoring pipelines and a logging system that helped the team address 50% more customer bug reports. Worked with IPC between main and renderer processes.</li></ul></div></article>
+</div></section>
+<section id="education" class="landmark"><div class="section-head"><h2>Education</h2><p>Computer science, mathematics, and finance.</p></div><div>
+<article class="entry"><div class="logo"><img src="portfolio-assets/penn.png" alt="University of Pennsylvania logo"></div><div><div class="entry-top"><h3><a href="https://www.upenn.edu/">University of Pennsylvania</a></h3><span class="date">2023 – 2027 (expected)</span></div><div class="role">Jerome Fisher Program in Management &amp; Technology · GPA 3.7</div><p>Master's and bachelor's degrees in Computer Science, Penn Engineering; B.S. in Economics, Finance concentration, The Wharton School.</p><p class="detail"><strong>Selected coursework:</strong> Database Systems, Data Structures &amp; Algorithms, Automata &amp; Complexity, Computer Systems, Statistical Inference, Discrete Mathematics, Corporate Finance.</p></div></article>
+<article class="entry"><div class="logo"><img src="portfolio-assets/tj.png" alt="TJHSST logo"></div><div><div class="entry-top"><h3>Thomas Jefferson High School for Science &amp; Technology</h3><span class="date">Class of 2023</span></div><div class="role">Science and technology magnet school</div><p>Regeneron ISEF finalist, three-time AIME qualifier, USACO Gold, and captain of TJ Machine Learning.</p></div></article></div></section>
+<section id="research" class="landmark"><div class="section-head"><h2>Research</h2><p>Selected peer-reviewed publications in machine learning and algorithms.</p><p style="margin-top:12px"><a href="https://scholar.google.com/citations?user=LEs2Di0AAAAJ&amp;hl=en">Google Scholar</a></p></div><div class="papers">
+<article class="paper"><div><div class="venue">AAAI 2023</div><h3>Tree Learning: Optimal Algorithms and Sample Complexity</h3><p class="authors">Dmitrii Avdiukhin, Grigory Yaroslavstev, Danny Vainstein, Orr Fischer, Sauman Das, Faraz Mirza</p><p>Algorithms and sample complexity for recovering hierarchical tree representations from labeled samples.</p><div class="paper-links"><a href="https://arxiv.org/abs/2302.04492">Read paper</a></div></div></article>
+<article class="paper with-image"><img class="research-image" src="portfolio-assets/mgmt.jpg" alt="MRI-based MGMT methylation research figure" loading="lazy"><div><div class="venue">IEEE ICTAI 2022</div><h3>Optimizing Prediction of MGMT Promoter Methylation from MRI Scans using Adversarial Learning</h3><p class="authors">Sauman Das</p><p>Explored radiomic and deep learning methods for predicting MGMT methylation status from brain MRI scans.</p><div class="paper-links"><a href="https://arxiv.org/abs/2201.04416">Read paper</a><a href="https://github.com/SD0313/MGMT-Methylation-Detection">GitHub</a></div></div></article>
+<article class="paper with-image"><img class="research-image" src="portfolio-assets/latentnet.png" alt="LatentNet architecture diagram" loading="lazy"><div><div class="venue">IEEE BIBM 2021</div><h3>Automated Bias Reduction in Deep Learning Based Melanoma Diagnosis using a Semi-Supervised Algorithm</h3><p class="authors">Sauman Das</p><p>Developed LatentNet, a semi-supervised approach to reduce the influence of overrepresented features in melanoma image classification.</p><div class="paper-links"><a href="https://doi.org/10.1109/BIBM52615.2021.9669772">Read paper</a><a href="https://github.com/SD0313/LatentNet">GitHub</a></div></div></article>
+</div></section>
+<section id="activities" class="landmark"><div class="section-head"><h2>Activities</h2><p>Beyond the classroom and workplace.</p></div><div>
+<article class="entry"><div class="logo"><img src="portfolio-assets/masala.png" alt="Penn Masala logo"></div><div><div class="entry-top"><h3><a href="https://www.pennmasala.com/">Penn Masala</a></h3><span class="date">2023 – Present</span></div><div class="role">President &amp; Lead Singer</div><p>Lead the world's first South Asian a cappella group, performing internationally, including at the Paris Olympics and Diwali at Times Square. Work across music and marketing initiatives.</p></div></article>
+<article class="entry"><div class="logo"><span class="initials">ML</span></div><div><h3>Machine Learning Research Club</h3><div class="role">Research Group · University of Pennsylvania</div><p>Collaborate on ML research, study theory through guest lectures, and organize events with researchers and industry speakers.</p></div></article>
+<article class="entry"><div class="logo"><span class="initials">WITG</span></div><div><h3>Wharton Investment &amp; Trading Group</h3><div class="role">Quantitative Analyst</div><p>Explore market making, portfolio optimization, statistics, and trading. Participate in competitions including Harvard Undergraduate Trading Competition and IMC Prosperity.</p></div></article>
+</div></section>
+<section id="awards" class="landmark"><div class="section-head"><h2>Honors</h2></div><div class="achievements">
+<div class="achievement"><h3>Neo Scholar</h3><p>Finalist</p></div><div class="achievement"><h3>Penn AI Hackathon</h3><p>3rd place · Hosted by Contrary</p></div><div class="achievement"><h3>Bessemer Venture Partner Fellowship</h3><p>Finalist</p></div><div class="achievement"><h3>Regeneron ISEF</h3><p>Finalist</p></div><div class="achievement"><h3>USA Computing Olympiad</h3><p>Gold division</p></div><div class="achievement"><h3>AIME</h3><p>Three-time qualifier · Max score 8</p></div>
+</div></section>
+<section id="skills" class="landmark"><div class="section-head"><h2>Technical skills</h2></div><div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">C++</span><span class="tag">C</span><span class="tag">TypeScript</span><span class="tag">Go</span><span class="tag">OCaml</span><span class="tag">SQL</span><span class="tag">Git</span></div></section>
+<section id="contact" class="contact"><div><h2>Let's connect.</h2><p>I'm always happy to discuss technology, research, and new opportunities.</p></div><div class="actions"><a class="button primary" href="mailto:sauman@wharton.upenn.edu">Get in touch</a><a class="button" href="https://www.linkedin.com/in/sauman-das/">LinkedIn</a></div></section>
+</main><footer class="footer"><div class="wrap"><span>© 2026 Sauman Das</span><span><a href="https://github.com/SD0313">GitHub</a> · <a href="https://scholar.google.com/citations?user=LEs2Di0AAAAJ&amp;hl=en">Google Scholar</a> · <a href="#">Back to top</a></span></div></footer>
+<script>const b=document.querySelector('.menu-toggle'),n=document.querySelector('#nav');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));});n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});</script>
+</body></html>
